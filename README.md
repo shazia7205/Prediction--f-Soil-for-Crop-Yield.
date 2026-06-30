@@ -22,6 +22,17 @@ This project develops a machine learning model that predicts the most suitable c
 * Flask
 * HTML
 * CSS
+  
+* Project Structure
+  
+Prediction-of-Soil-for-Yielding-the-Crop/
+│── dataset/
+│── model/
+│── static/
+│── templates/
+│── app.py
+│── requirements.txt
+│── README.md
 
 # How to Run the Project
 
