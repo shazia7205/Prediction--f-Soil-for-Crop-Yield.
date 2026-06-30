@@ -23,18 +23,6 @@ This project develops a machine learning model that predicts the most suitable c
 * HTML
 * CSS
 
-# Project Structure
-
-text
-Prediction-of-Soil-for-Yielding-the-Crop/
-│── dataset/
-│── model/
-│── static/
-│── templates/
-│── app.py
-│── requirements.txt
-│── README.md
-
 # How to Run the Project
 
 1. Clone this repository.
